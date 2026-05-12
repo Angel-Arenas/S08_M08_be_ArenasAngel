@@ -17,7 +17,9 @@ BEGIN
     CREATE TABLE streaming_service (
         id BIGINT IDENTITY(1,1) PRIMARY KEY,
         nombre NVARCHAR(255) NOT NULL,
+        email NVARCHAR(255),
         precio DECIMAL(10,2) NOT NULL,
+        planes NVARCHAR(50) NOT NULL,
         fechaInicio NVARCHAR(50) NOT NULL,
         fechaFin NVARCHAR(50) NOT NULL,
         estado NVARCHAR(50) NOT NULL
@@ -28,3 +30,4 @@ GO
 -- Verificar tabla creada
 SELECT * FROM streaming_service;
 GO
+
